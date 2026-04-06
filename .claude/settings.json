@@ -1,0 +1,6 @@
+{
+  "env": {
+    "ANTHROPIC_API_URL": "https://<your-resource-name>.services.ai.azure.com/models",
+    "ANTHROPIC_API_KEY": "<your-azure-foundry-api-key>"
+  }
+}
